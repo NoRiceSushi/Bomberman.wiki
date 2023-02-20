@@ -3,7 +3,7 @@ Welcome to the Bomberman wiki!
 Bombing game puzzle
 
 Aleix Botella
-Raul Sanchez
+<p>Raul Sanchez
 Junhao Chen
 Alejandro Ibañez
 Shuohao Huang
