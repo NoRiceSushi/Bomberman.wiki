@@ -1,6 +1,6 @@
 Welcome to the Bomberman wiki!
 #Bomberman
-Bombing game puzzle
+Puzzle game, stylisticly similar to Puyo Puyo. Consist of stacking bombs and chaining <br>
 
 Aleix Botella <br>
 Raül Sánchez<br>
