@@ -1,12 +1,11 @@
-Welcome to the Bomberman wiki! <br>
+# Bomberman: Panic Bomber <br>
 
 ![image](https://user-images.githubusercontent.com/125640143/220059982-071351ec-17eb-44b4-ba71-fce837e89ce6.png)
+<3br><br><br>
+Bomberman: Panic Bomber is a puzzle game developed for PC engine in 1994. The game consist on connecting 3 or more color bombermans in a vertical, horizontal or diagonal way. Some bombs may appear and disturb the player, so the objective is to destroy them with our own bombs.  <br>
 
-#Bomberman
-Puzzle game, stylisticly similar to Puyo Puyo. Consist of stacking bombs and chaining <br>
-
-Aleix Botella <br>
-Raül Sánchez<br>
-Junhao Chen<br>
-Alejandro Ibáñez<br>
-Shuohao Huang<br>
+Aleix Botella [@nombre] (rol)<br>
+Raül Sánchez [@Galycon] (rol) <br>
+Junhao Chen [@nombre] (rol) <br>
+Alejandro Ibáñez [@nombre] (rol) <br>
+Shuohao Huang [@nombre] (rol) <br>
