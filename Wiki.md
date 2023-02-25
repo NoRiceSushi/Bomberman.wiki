@@ -1,4 +1,4 @@
-# Bomberman: Panic Bomber <br>
+# Introduction <br>
 
 ![image](https://user-images.githubusercontent.com/125640143/220059982-071351ec-17eb-44b4-ba71-fce837e89ce6.png)
 <br><br><br>
