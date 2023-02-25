@@ -9,6 +9,6 @@ Bomberman: Panic Bomber is a puzzle game developed for PC engine in 1994. The ga
 ***
 Aleix Botella [@nombre] (rol)<br>
 Raül Sánchez [@Galycon] (rol) <br>
-Junhao Chen [@nombre] (rol) <br>
+Junhao Chen [@Chen075] (rol) <br>
 Alejandro Ibáñez [@nombre] (rol) <br>
 Shuohao Huang [@nombre] (rol) <br>
