@@ -8,9 +8,3 @@ Raül Sánchez [@Galycon] (rol) <br>
 Junhao Chen [@nombre] (rol) <br>
 Alejandro Ibáñez [@nombre] (rol) <br>
 Shuohao Huang [@nombre] (rol) <br>
-
-General Analysis<br> 
-Design<br>
-UI<br>
-Audio<br>
-Art<br>
