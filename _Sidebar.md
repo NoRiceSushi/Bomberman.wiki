@@ -1,6 +1,6 @@
 -> [Home Page](https://github.com/NoRiceSushi/Bomberman/wiki)
 
--> [General Analysis](https://github.com/NoRiceSushi/Bomberman/wiki/Game-Analysis)
+-> [General Analysis](https://github.com/NoRiceSushi/Bomberman/wiki/General-Analysis)
 
 -> [Design](https://github.com/NoRiceSushi/Bomberman/wiki/Design)
 
