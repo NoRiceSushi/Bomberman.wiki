@@ -35,3 +35,4 @@ Click [here](https://github.com/NoRiceSushi/Bomberman/tree/main/audio/audio_neo_
 ***
 ### Reference
 https://downloads.khinsider.com/game-soundtracks/album/bomberman-panic-bomber-arcade
+https://www.sounds-resource.com/snes/superbombermanpanicbomberw/sound/36571/
