@@ -6,5 +6,16 @@ The genre of the game is the logical one, so the player must complete a series o
 ### Technical profile <br>
 ***
 
+Bomberman game was firstly developed for PC engine, so we can deduce that the specifications of the game must follow the PC Engine ones. The CPU is a chip made by Hudson Soft, which has this specifications: <br><br>
+
+* **CPU:** 1.79 MHz, but can work at 7.16 MHz if the chip is on speed mode. (This may heat the CPU).
+* **CPU:**
+* **CPU:**
+* **CPU:**
+
+
+
+
+
 ### History of the game <br>
 ***
