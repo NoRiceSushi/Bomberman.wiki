@@ -3,7 +3,26 @@ Bomberman: Panic Bomber is game launched for different different electronic devi
 ***
 **Music**<br>
 Click [here](https://github.com/NoRiceSushi/Bomberman/tree/main/audio/audio_neo_geo) to check the entire music folder.<br>
-[Intro Neo-Geo](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/01%20Neo-Geo%20Opening%20Theme.ogg)
+[Intro Neo-Geo](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/01%20Neo-Geo%20Opening%20Theme.ogg)<br>
+[Title](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/02%20Title.ogg)<br>
+[How to Play](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/03%20How%20to%20Play.ogg)<br>
+[Ranking](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/04%20Ranking.ogg)<br>
+[Title MVS](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/05%20Title%20MVS.ogg)<br>
+[Stage Start](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/06%20Stage%20Start.ogg)<br>
+[Ready](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/07%20Ready.ogg)<br>
+[Stage 1](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/08%20Stage%201.ogg)<br>
+[Stage 2](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/09%20Stage%202.ogg)<br>
+[Stage 3](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/10%20Stage%203.ogg)<br>
+[Stage 4](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/11%20Stage%204.ogg)<br>
+[Stage 5](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/12%20Stage%205.ogg)<br>
+[Stage 6](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/13%20Stage%206.ogg)<br>
+[Stage 7](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/14%20Stage%207.ogg)<br>
+[Stage 8](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/15%20Stage%208.ogg)<br>
+[Stage 9](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/16%20Stage%209.ogg)<br>
+[vs Mode](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/17%20VS%20Mode.ogg)<br>
+[Win](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/18%20Win.ogg)<br>
+[Lose](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/19%20Lose.ogg)<br>
+
 ***
 **Pre**
 ***
