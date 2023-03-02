@@ -1,8 +1,10 @@
 ### Genre <br>
 ***
+Bomberman Panic Bomber is a puzzle game. It is part of the Bomberman series, which originated as a maze-based action game, but this particular game is a puzzle game rather than an action game, its genre may be the logical one.
 
-The genre of the game is the logical one, so the player must complete a series of puzzles to achieve a victory. There are some similar games at this time, the first one of this genre is Tetris, a game where you have to make a complete horizontal line to continue playing while you receive pieces that fall. It was kinda successful in Japan, receiving a 22 out of 40 in the Famicom, some professionals called the game an unexceptional copy of Tetris and others decided that the game was quite original to shine by his own. 
+In this videogame, the player controls a character who drops bombs onto a playfield. The goal is to create chains of bombs that will explode and clear the playfield of all the blocks. The game features a single-player mode where the player must clear stages of increasing difficulty, and a multiplayer mode where two players can compete against each other.
 
+The gameplay mechanics of Bomberman Panic Bomber are similar to other popular puzzle games of the time, such as Tetris and Dr. Mario, but with its own unique twist. The game features cute and colorful graphics and a catchy soundtrack, which helped it gain popularity among puzzle game fans.
 ### Technical profile <br>
 ***
 Bomberman game was firstly developed for PC engine, so we can deduce that the specifications of the game must follow the PC Engine ones. The PC engine uses an effective 21 bit memory map... 13 bits of the address specified, and 8 bits from the MPR register. The topmost 3 bits are mapped through a Memory Management unit which maps to Ram/Rom or hardware. The CPU is a chip made by Hudson Soft, which has these specifications: <br><br>
@@ -18,3 +20,8 @@ Bomberman game was firstly developed for PC engine, so we can deduce that the sp
 
 ### History of the game <br>
 ***
+Bomberman Panic Bomber is a puzzle game in the Bomberman series that was released in 1994. The game was developed and published by Hudson Soft, a Japanese video game company that is now defunct. It was initially released for the arcade on December 1994, with a hardware based on the PC Engine. It was later released for various home consoles, including the Super Nintendo Entertainment System (SNES), Sega Saturn, and PlayStation.
+
+The game features gameplay similar to Tetris or Columns, where players must clear falling blocks by matching them together. However, instead of simply matching colors or shapes, players must match bombs together to create explosions and defeat opponents. It also introduced a new character to the series, named Bagura, who is the main antagonist of the game. The game features a story mode where players must defeat Bagura and his minions across various levels and difficulty settings.
+
+Over the years, there have been several versions and remakes of Bomberman Panic Bomber. The game was included in various collections of classic Hudson Soft games, such as the PC Engine Best Collection and the Hudson Selection series. It was also released for mobile devices and as a digital download for the Nintendo Wii and Wii U consoles.
