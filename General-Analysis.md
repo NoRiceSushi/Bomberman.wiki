@@ -5,17 +5,16 @@ The genre of the game is the logical one, so the player must complete a series o
 
 ### Technical profile <br>
 ***
+Bomberman game was firstly developed for PC engine, so we can deduce that the specifications of the game must follow the PC Engine ones. The PC engine uses an effective 21 bit memory map... 13 bits of the address specified, and 8 bits from the MPR register. The topmost 3 bits are mapped through a Memory Management unit which maps to Ram/Rom or hardware. The CPU is a chip made by Hudson Soft, which has these specifications: <br><br>
 
-Bomberman game was firstly developed for PC engine, so we can deduce that the specifications of the game must follow the PC Engine ones. The CPU is a chip made by Hudson Soft, which has this specifications: <br><br>
-
-* **CPU:** 1.79 MHz, but can work at 7.16 MHz if the chip is on speed mode. (This may heat the CPU).
-* **CPU:**
-* **CPU:**
-* **CPU:**
-
-
-
-
+* **Cpu:** 1.79mhz HuC6280 (7.16 MHz fast mode)
+* **Ram:** 8k
+* **Vram:** 64k
+* **Resolution:** 256x239 / 565x242
+* **Sprites:** 64 onscreen, 16 per line (16x16 - 32x64)
+* **Tilemap:** 32x32 (or higher)... max 2048 unique patterns
+* **Colors:** 612 onscreen (16 per tile/sprite)
+* **Sound chip:** HuC6280 6 channel wavetable synthesis
 
 ### History of the game <br>
 ***
