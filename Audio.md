@@ -22,7 +22,13 @@ Click [here](https://github.com/NoRiceSushi/Bomberman/tree/main/audio/audio_neo_
 [vs Mode](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/17%20VS%20Mode.ogg)<br>
 [Win](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/18%20Win.ogg)<br>
 [Lose](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/19%20Lose.ogg)<br>
-
+[Stage Clear](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/20%20Stage%20Clear.ogg)<br>
+[New Challenger](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/21%20Here%20Comes%20a%20New%20Challenger.ogg)<br>
+[6-Chain Combo](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/22%206-Chain%20Combo.ogg)<br>
+[Danger](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/23%20Danger.ogg)<br>
+[Game Over](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/24%20Game%20Over.ogg)<br>
+[High Score](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/25%20High%20Score.ogg)<br>
+[Ending](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/26%20Ending.ogg)<br>
 ***
 **Pre**
 ***
