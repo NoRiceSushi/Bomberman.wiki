@@ -1,5 +1,5 @@
 ### 
-Bomberman: Panic Bomber is game launched for different different electronic devices, with each console having some different audios . The audio will be specifically from the Bomberman: Panic Bomber Neo-Geo (1994). 
+Bomberman: Panic Bomber is game launched for different different electronic devices, with each device having different audios. The audio will be specifically from the Bomberman: Panic Bomber Neo-Geo (1994). 
 ***
 **Music**<br>
 The music is composed by Jun Chikuma and Kenichi Koyano.<br>
