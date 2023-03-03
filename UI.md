@@ -55,6 +55,22 @@ After the player loses, the game will ask if the user would like to continue, wi
 ![image](https://user-images.githubusercontent.com/125640148/222789919-6f5d68f3-238e-447a-88ec-62a92af650d4.png)
 ![image](https://user-images.githubusercontent.com/125640148/222789949-68d99f52-d9e3-4abf-aae7-16fcebf34190.png)
 
+HUD ANALISIS:
+
+The HUD of Bomberman is intuitive and easy to understand. since all the elements are big and have their own shapes and colors.
+
+On the upper left corner there’s the score icon, this one shows in real time the amount of points the player has. The points will increment if the player removes the elements such as characters or bombs or by pressing the “down arrow” button.
+
+Just below, there's the fire icon with a multiplier next to him, this multiplier determines the number of squares the explosion of the fire bomb can reach. This number will increase during the game.
+
+On the upper right corner there's a square in in which inside of it there's a drawing of a bomb that grows during the game, the bomb grow speed depends on the amount of elements that are removed.
+
+Lastly, on the bottom of the image we have the number of the level the player is and the amount of available credits.
+
+![image](https://user-images.githubusercontent.com/125640148/222829356-0e1bdc6a-b9fe-4f78-8ce4-b54d6122ee87.png)
+
+
+
 
 
 
