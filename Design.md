@@ -32,6 +32,8 @@ Bomberman Panic Bomber is a "falling blocks" puzzle game based on the Bomberman 
 
 To do this you have to cause chains of bombs to explode that sends useless rubble over to your opponents field, which they must remove.
 These bombs can be earned by causing chains of three identical blocks to disappear. Bombs can only be blown up with an explosion from a lit bomb, wich falls from the top of the screen every so often. If the player has exploded enough bombs, they can eventually earn a giant bomb, which will remove a large amount of debris from the playing field and send it to your opponents field and causing a good deal of trouble.
+![image](https://user-images.githubusercontent.com/125253383/222934270-ea0ad8f0-6c27-4099-9e99-b376bb56bc47.png)
+
 
 **CONTROLS**
 
