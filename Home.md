@@ -1,5 +1,5 @@
 
-![image](https://ibb.co/wzNdjn8)
+![image](https://github.com/NoRiceSushi/Bomberman/blob/main/art/general_resources/Studio%20Logo.jpg)
 
 ![image](https://user-images.githubusercontent.com/125640143/220059982-071351ec-17eb-44b4-ba71-fce837e89ce6.png)
 <br>
