@@ -8,6 +8,18 @@ The game's story mode its centered around Bomberman's hunt for the Golden Bomber
 
 **ANALYSIS OF LEVELS**
 
+The player must defeat their opponent to advance to the next level. The player can choose the difficulty of the game between Easy Mode, Normal Mode and Hard Mode. If the player chooses the Easy Mode the bombs will have a larger explosion radius, but if they choose Hard Mode, the fire will start with the smallest blast and the Megabomb bar will be harder to be filled.
+
+There are a total of 16 opponents and each one has a unique strategy:
+
+* Ballom the balloon- This balloon is the weakest enemy of the game, it's level is centered to make the player get used to the mechanics and the controls of the game, it's very slow and predictible
+* Telpio the octopus - He is the second opponent of the game he is one of the weakest, Telpio is a little bit faster than Ballom but he doesnt have a very different strategy than him.
+* Buroru the ghost - This opponent starts to have an average speed at the field, he likes to stack blocks in the corners.
+* Pass the lion - This opponent is very fast but sometimes hesitates about placing some blocks.
+* Funya the slime - He is very fast and tenacious, very quickly at making stacks, the player must use his power-up to defeat him.
+
+
+
 **GAMEPLAY**
 
 Bomberman Panic Bomber is a "falling blocks" puzzle game based on the Bomberman franchise. As a player you must make the opponent to lose by causing their field to fill to the top with objects.
