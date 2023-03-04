@@ -1,7 +1,11 @@
 
 **NARRATIVE**
 
-The game's story mode its centered around Bomberman's hunt for the Golden Bomber statue. To reach to the Golden Bomber statue he will have to fight against several different odd characters, like Drifty the balloon or Cecil the tiger.
+_Battle for Peace, Bomberman!!_
+
+_It is the near future. In the corner of the galaxy lies the star Nogisusu, naturally blessed with peace, where everybody lives quietly. But one day, of course, monster underlings of Maou Bugler began laying waste to the star. Bugler boarded a floating castle in the sky in order to get revenge on Bomberman, who lives peacefully on this star. To restore peace to Nogisusu, Bomberman must once again embark on an adventurous journey, heading toward the floating castle suspended above the northern mountains._
+
+**(Introduction from PC Engine version manual)**
 
 ![2023-03-04 (2)](https://user-images.githubusercontent.com/125253383/222922188-b1896b8d-8ac0-44ec-ba65-e28bf6e07414.png)
 
