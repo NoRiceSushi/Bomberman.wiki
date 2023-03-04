@@ -11,4 +11,4 @@ Aleix Botella [@nombre] (rol)<br>
 Raül Sánchez [@Galycon] (rol) <br>
 Junhao Chen [@Chen075] (audio) <br>
 Alejandro Ibáñez [@nombre] (rol) <br>
-Shuohao Huang [@nombre] (rol) <br>
+Shuohao Huang [@NoRiceSushi] (Design) <br>
