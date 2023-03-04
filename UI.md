@@ -1,5 +1,3 @@
-Welcome to the Bomberman wiki!
-
 The menu flow in Bomberman Panic Bomber is as follows:
 
 Intro:	The moment the game is started, the first image that appears is the common intro of the “Neo Geo” console. 
