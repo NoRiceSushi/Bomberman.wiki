@@ -32,6 +32,7 @@ Click [here](https://github.com/NoRiceSushi/Bomberman/tree/main/audio/audio_neo_
 [Ending](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/26%20Ending.ogg)<br>
 ***
 ### FX
+![opo](https://im4.ezgif.com/tmp/ezgif-4-c949366b00.png)
 ***
 ### Reference
 https://downloads.khinsider.com/game-soundtracks/album/bomberman-panic-bomber-arcade<br>
