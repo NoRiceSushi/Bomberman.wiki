@@ -67,8 +67,16 @@ Lastly, on the bottom of the image we have the number of the level the player is
 
 ![image](https://user-images.githubusercontent.com/125640148/222829356-0e1bdc6a-b9fe-4f78-8ce4-b54d6122ee87.png)
 
+SPRITESHEET OF UI ELEMENTS:
+
+UI elements refer to the components or visual elements that make up a user interface. They include buttons, icons, menus, text boxes, checkboxes, radio and buttons. Basically, those are the elements that help the user to play the game.                                                                                                                                          
+                                                                                                                                                                     
+These are the ones from Bomberman:
 
 
+
+
+![image](https://user-images.githubusercontent.com/125640148/222984700-514a736b-e3aa-492f-8469-1d44ea9f2d9f.png)
 
 
 
