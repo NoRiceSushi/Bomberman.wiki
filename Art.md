@@ -48,7 +48,6 @@ And finally we can find some particles:
 <img src="https://raw.githubusercontent.com/NoRiceSushi/Bomberman/7e80995479234775b1981402c4cd3ea142cb3ed7/art/sprite/objects/star_gif.gif" width="240">
 
 Here we can see all of the main sprites of the game:
-![PanicBomberSprites](https://user-images.githubusercontent.com/125640224/222897488-5d214985-0cba-454d-9979-60b5af714e87.png)
 
 * In the first column we can find the main sprites of the characters. This game has similarity with Tetris since the mechanics are similar, but as for the art used in Panic Bomber the falling blocks are personified, since they have been added a face which is making facial expressions while the game passes and this makes the game much more fun. <br>
 
