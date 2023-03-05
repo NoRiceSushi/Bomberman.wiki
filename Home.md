@@ -17,3 +17,6 @@ Raül Sánchez [@Galycon] (Main Programmer) <br>
 Junhao Chen [@Chen075] (Audio Director) <br>
 Alejandro Ibáñez [@nombre] (Main Artist) <br>
 Shuohao Huang [@NoRiceSushi] (Main Designer) <br>
+
+### References:
+***
