@@ -8,7 +8,7 @@ Click [here](https://github.com/NoRiceSushi/Bomberman/tree/main/audio/audio_neo_
 
 |Music|Screenshot|
 | --- | --- |
-[Intro Neo-Geo](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/01%20Neo-Geo%20Opening%20Theme.ogg)<br> |pao|
+[Intro Neo-Geo](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/01%20Neo-Geo%20Opening%20Theme.ogg)<br> |![opening](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/image_wiki/Neo-Geo_opening.png)|
 [Title](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/02%20Title.ogg)<br>
 [How to Play](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/03%20How%20to%20Play.ogg)<br> |xiao|
 [Ranking](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/04%20Ranking.ogg)<br>
