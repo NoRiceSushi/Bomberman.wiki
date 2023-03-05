@@ -9,10 +9,26 @@ We were unable to find the concept art used in the development of the game.
 **Obtainig the sprites**<br>
 Special thanks to @msabate00 for showing us a methodology for obtaining sprites by recording the Mame emulator using mng files, after that cut it in Photoshop.
 
-**Sprites sheets**<br>
+**Sprites sheets** <br>
+
+In this area we can see the main character sprites. Then a small demonstration of gifs to see the different animations of the game. <br>
+
+![black_puyo](https://user-images.githubusercontent.com/125640224/222960989-03798272-66f2-469f-a62a-b7ea962eef44.png)
+![blue_puyo](https://user-images.githubusercontent.com/125640224/222960995-e91ff5ea-989d-476f-ab27-27010bc1badd.png)
+![red_puyo](https://user-images.githubusercontent.com/125640224/222961018-be159479-5636-44cc-9ad2-ce2367e543bd.png)
+![white_puyo](https://user-images.githubusercontent.com/125640224/222961030-4175cda8-0d1d-4607-95be-088009476d6b.png) <br>
+
+![blue_idle_gif](https://user-images.githubusercontent.com/125640224/222961075-7dcc20bb-1884-4905-b018-295e997b72f0.gif)
+
+Next we can see the sprites of the bombs with the following animation:<br>
+![bomb_puyo](https://user-images.githubusercontent.com/125640224/222961209-2bb9f304-4eb1-4ac0-a1f8-881eb1ba1017.png)
+![bomba](https://user-images.githubusercontent.com/125640224/222961287-a92b9bbb-b533-4fa2-91f9-4c89551a0e4d.png)
+![bombu](https://user-images.githubusercontent.com/125640224/222961299-29f0162a-56bf-4790-b65b-b90dcda47b9d.png)
+![bombi](https://user-images.githubusercontent.com/125640224/222961303-e2090084-e761-41fb-b793-b41602fee267.png) <br>
+![bomba_gif](https://user-images.githubusercontent.com/125640224/222961312-5105ab32-e5cd-4984-9198-916094836515.gif)
 
 
-Here we can see the main sprites of the game:
+Here we can see all of the main sprites of the game:
 ![PanicBomberSprites](https://user-images.githubusercontent.com/125640224/222897488-5d214985-0cba-454d-9979-60b5af714e87.png)
 
 * In the first column we can find the main sprites of the characters. This game has similarity with Tetris since the mechanics are similar, but as for the art used in Panic Bomber the falling blocks are personified, since they have been added a face which is making facial expressions while the game passes and this makes the game much more fun. <br>
