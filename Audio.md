@@ -36,13 +36,12 @@ Click [here](https://github.com/NoRiceSushi/Bomberman/tree/main/audio/audio_neo_
 [Ending](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/26%20Ending.ogg)<br>|![credit](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/image_wiki/credits.png) |
 ***
 ### SFX
-The sounds effects is extracted by -wavwrite the game in Mame emulator, hencefor there's a overlap between the music and the sound effect<br>
-Click_ to check the entire sfx folder in wav format.<br>
+The sounds effects is extracted by -wavwrite the game in Mame emulator and splitted with Audacity, hencefor there's a overlap between the music and the sound effect<br>
+Click [here]() to check the entire sfx folder in wav format.<br>
 **sound effects**
 **voices**
 
 ***
-### Reference
+### Resources
 https://downloads.khinsider.com/game-soundtracks/album/bomberman-panic-bomber-arcade<br>
-https://www.sounds-resource.com/snes/superbombermanpanicbomberw/sound/36571/<br>
-https://www.sounds-resource.com/snes/superbombermanpanicbomberw/sound/36572/ <br>
+
