@@ -18,7 +18,7 @@ Click [here](https://github.com/NoRiceSushi/Bomberman/tree/main/audio/audio_neo_
 [Stage 1](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/08%20Stage%201.ogg)<br>| ![1](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/image_wiki/Stage1.png)|
 [Stage 2](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/09%20Stage%202.ogg)<br>|![2](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/image_wiki/Stage2.png) |
 [Stage 3](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/10%20Stage%203.ogg)<br>| ![3](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/image_wiki/Stage3.png)|
-[Stage 4](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/11%20Stage%204.ogg)<br>|![4](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/image_wiki/Stage4.png) |
+[Stage 4](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/11%20Stage%204.ogg)<br>|![4](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/image_wiki/Satge4.png)|
 [Stage 5](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/12%20Stage%205.ogg)<br>| ![5](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/image_wiki/Stage5.png)|
 [Stage 6](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/13%20Stage%206.ogg)<br>| ![6](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/image_wiki/Stage6.png)|
 [Stage 7](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/14%20Stage%207.ogg)<br>| ![7](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/image_wiki/Stage7.png)|
