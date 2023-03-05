@@ -11,7 +11,7 @@ Special thanks to @msabate00 for showing us a methodology for obtaining sprites 
 
 **Sprites sheets** <br>
 
-In this area we can see the main character sprites. Then a small demonstration of gifs to see the different animations of the game. <br>
+In this area we can see the main character sprites. Then a small demonstration of a gif to see the animations of the character. <br>
 
 ![black_puyo](https://user-images.githubusercontent.com/125640224/222960989-03798272-66f2-469f-a62a-b7ea962eef44.png)
 ![blue_puyo](https://user-images.githubusercontent.com/125640224/222960995-e91ff5ea-989d-476f-ab27-27010bc1badd.png)
@@ -25,8 +25,25 @@ Next we can see the sprites of the bombs with the following animation:<br>
 ![bomba](https://user-images.githubusercontent.com/125640224/222961287-a92b9bbb-b533-4fa2-91f9-4c89551a0e4d.png)
 ![bombu](https://user-images.githubusercontent.com/125640224/222961299-29f0162a-56bf-4790-b65b-b90dcda47b9d.png)
 ![bombi](https://user-images.githubusercontent.com/125640224/222961303-e2090084-e761-41fb-b793-b41602fee267.png) <br>
-![bomba_gif](https://user-images.githubusercontent.com/125640224/222961312-5105ab32-e5cd-4984-9198-916094836515.gif)
+![bomba_gif](https://user-images.githubusercontent.com/125640224/222961312-5105ab32-e5cd-4984-9198-916094836515.gif) <br>
 
+In addition, these sprites are the special effects of the bomb when it explodes: <br>
+<img src="https://user-images.githubusercontent.com/125640224/222961455-ffab28c0-5475-4125-8595-eecb7df23ae0.png" width="240">
+<img src="https://user-images.githubusercontent.com/125640224/222961468-11bf31a6-0000-4b8b-97b5-53faeb26df19.png" width="240">
+<img src="https://user-images.githubusercontent.com/125640224/222961473-7d36826c-fed3-4800-9ac3-61527d5a7fc4.png" width="240">
+<img src="https://user-images.githubusercontent.com/125640224/222961477-0cf7ea7d-4bc8-47ff-8d38-4c6abfb5ed36.png" width="240">
+<img src="https://user-images.githubusercontent.com/125640224/222961486-e582fc26-b0b9-43de-9b60-c4e038068c4f.png" width="240">
+<img src="https://user-images.githubusercontent.com/125640224/222961491-1a5de0ef-82f7-4b1f-9a30-57a82049bf17.png" width="240">
+<img src="https://user-images.githubusercontent.com/125640224/222961492-996ab42b-0378-45a5-b55d-9f6c8074fdf8.gif" width="240"> <br>
+
+And finally we can find some particles:
+
+<img src="https://raw.githubusercontent.com/NoRiceSushi/Bomberman/7e80995479234775b1981402c4cd3ea142cb3ed7/art/sprite/objects/star1big.png" width="240">
+<img src="https://raw.githubusercontent.com/NoRiceSushi/Bomberman/7e80995479234775b1981402c4cd3ea142cb3ed7/art/sprite/objects/star2big.png" width="240">
+<img src="https://raw.githubusercontent.com/NoRiceSushi/Bomberman/7e80995479234775b1981402c4cd3ea142cb3ed7/art/sprite/objects/star3big.png" width="240">
+<img src="https://raw.githubusercontent.com/NoRiceSushi/Bomberman/7e80995479234775b1981402c4cd3ea142cb3ed7/art/sprite/objects/star4big.png" width="240">
+<img src="https://raw.githubusercontent.com/NoRiceSushi/Bomberman/7e80995479234775b1981402c4cd3ea142cb3ed7/art/sprite/objects/star5big.png" width="240">
+<img src="https://raw.githubusercontent.com/NoRiceSushi/Bomberman/7e80995479234775b1981402c4cd3ea142cb3ed7/art/sprite/objects/star_gif.gif" width="240">
 
 Here we can see all of the main sprites of the game:
 ![PanicBomberSprites](https://user-images.githubusercontent.com/125640224/222897488-5d214985-0cba-454d-9979-60b5af714e87.png)
