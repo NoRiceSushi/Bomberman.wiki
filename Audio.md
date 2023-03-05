@@ -40,15 +40,21 @@ The sounds effects is extracted by -wavwrite the game in Mame emulator and split
 Click [here](https://github.com/NoRiceSushi/Bomberman/tree/main/audio/sfx) to check the entire sfx folder in wav format.<br>
 |Sound effect|where|
 | --- | --- |
-pita<br>
-<br>
-<br>
-<br>
-
+[combo](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/sfx/combo.wav)<br>
+[click](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/sfx/second.wav)<br>|after selecting the player1 then will appear the stage start|
+[insert](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/sfx/shortfirst.wav)<br>
+[startexplo](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/sfx/startexplosion.wav)<br>
+[placed](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/sfx/downfloor.wav)<br>
+[rotate](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/sfx/rotate.wav)<br>
+[countdown](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/sfx/countdown.wav)<br>
+[explocion](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/sfx/explode.wav)<br>
 ***
 |Voices|where|
 | --- | --- |
-
+[start](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/sfx/letsgo.wav)<br>
+[losing](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/sfx/losingshout.wav)<br>
+[danger](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/sfx/dangershout.wav)<br>
+[enemyvictorius](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/sfx/enemyvictoryshout.wav)<br>
 ***
 ### References
 https://downloads.khinsider.com/game-soundtracks/album/bomberman-panic-bomber-arcade<br>
