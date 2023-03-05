@@ -1,5 +1,8 @@
 ### Genre <br>
 ***
+<p align="center">
+<img src="https://github.com/NoRiceSushi/Bomberman/blob/main/art/general_resources/temp-9-752x440.jpg">
+
 Bomberman Panic Bomber is a puzzle game. It is part of the Bomberman series, which originated as a maze-based action game, but this particular game is a puzzle game rather than an action game, its genre may be the logical one.
 
 In this videogame, the player controls a character who drops bombs onto a playfield. The goal is to create chains of bombs that will explode and clear the playfield of all the blocks. The game features a single-player mode where the player must clear stages of increasing difficulty, and a multiplayer mode where two players can compete against each other.
@@ -9,6 +12,8 @@ The gameplay mechanics of Bomberman Panic Bomber are similar to other popular pu
 <br>
 <p align="center">
 <img src="https://github.com/NoRiceSushi/Bomberman/blob/main/art/general_resources/PCE_Super_CD-ROM%C2%B2_Bomberman_-_Panic_Bomber_(Bonb%C4%81man_-_Panikku_Bonb%C4%81).png">
+<br>
+<img src="https://github.com/NoRiceSushi/Bomberman/blob/main/art/general_resources/1124517600_892467_1533303648_sumario_normal.jpg">
 
 ### Technical profile <br>
 ***
