@@ -13,7 +13,7 @@ Special thanks to @msabate00 for showing us a methodology for obtaining sprites 
 
 **Sprites sheets** <br>
 
-In this area we can see the main character sprites. Then a small demonstration of a gif to see the animations of the character. <br>
+In this area we can see the pieces sprites. Then a small demonstration of a gif to see the animations of the character. <br>
 
 ![black_puyo](https://user-images.githubusercontent.com/125640224/222960989-03798272-66f2-469f-a62a-b7ea962eef44.png)
 ![blue_puyo](https://user-images.githubusercontent.com/125640224/222960995-e91ff5ea-989d-476f-ab27-27010bc1badd.png)
