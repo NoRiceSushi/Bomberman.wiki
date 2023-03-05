@@ -76,7 +76,7 @@ These are the ones from Bomberman:
 
 
 
-![image](https://user-images.githubusercontent.com/125640148/222984700-514a736b-e3aa-492f-8469-1d44ea9f2d9f.png)
+![image](https://user-images.githubusercontent.com/125640148/222985572-0c8c800a-376f-4f24-bcae-f3f382e1def7.png)
 
 
 
