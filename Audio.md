@@ -36,9 +36,15 @@ Click [here](https://github.com/NoRiceSushi/Bomberman/tree/main/audio/audio_neo_
 [Ending](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/26%20Ending.ogg)<br>|![credit](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/image_wiki/credits.png) |
 ***
 ### SFX
-The sounds effects is extracted by -wavwrite the game in Mame emulator and splitted with Audacity, hencefor there's a overlap between the music and the sound effect<br>
+The sounds effects is extracted by -wavwrite the game in Mame emulator and splitted with Audacity, hence there's a overlap between the music and the sound effect<br>
 Click [here]() to check the entire sfx folder in wav format.<br>
-**sound effects**
+|Sound effect|where|
+| --- | --- |
+pita<br>king
+<br>
+<br>
+<br>
+***
 **voices**
 
 ***
