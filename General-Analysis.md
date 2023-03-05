@@ -18,6 +18,11 @@ Bomberman game was firstly developed for PC engine, so we can deduce that the sp
 * **Colors:** 612 onscreen (16 per tile/sprite)
 * **Sound chip:** HuC6280 6 channel wavetable synthesis
 
+<br>
+<p align="center">
+<img src="https://github.com/NoRiceSushi/Bomberman/blob/main/art/general_resources/TurboGrafx16-Console-Set.png" width="487" height="315">
+<br>
+
 ### History of the game <br>
 ***
 Bomberman Panic Bomber is a puzzle game in the Bomberman series that was released in 1994. The game was developed and published by Hudson Soft, a Japanese video game company that is now defunct. It was initially released for the arcade on December 1994, with a hardware based on the PC Engine. It was later released for various home consoles, including the Super Nintendo Entertainment System (SNES), Sega Saturn, and PlayStation.
