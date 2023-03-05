@@ -33,7 +33,7 @@ Click [here](https://github.com/NoRiceSushi/Bomberman/tree/main/audio/audio_neo_
 [Danger](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/23%20Danger.ogg)<br>| ![danger](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/image_wiki/Danger.png)|
 [Game Over](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/24%20Game%20Over.ogg)<br>| ![over](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/image_wiki/Game_over.png)|
 [High Score](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/25%20High%20Score.ogg)<br>| |
-[Ending](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/26%20Ending.ogg)<br>| |
+[Ending](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/26%20Ending.ogg)<br>|![credit](https://github.com/NoRiceSushi/Bomberman/tree/main/audio/image_wiki) |
 ***
 ### SFX
 Click_ to check the entire sfx folder in wav format.<br>
