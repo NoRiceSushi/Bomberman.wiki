@@ -44,10 +44,13 @@ pita<br>
 <br>
 <br>
 <br>
+
+***
 |Voices|where|
 | --- | --- |
 
 ***
-### Resources
+### References
 https://downloads.khinsider.com/game-soundtracks/album/bomberman-panic-bomber-arcade<br>
 
+> > > > > > > 1. 
