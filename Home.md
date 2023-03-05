@@ -18,4 +18,5 @@ Junhao Chen [@Chen075] (Audio Director/Junior Artist) <br>
 Alejandro Ibáñez [@nombre] (Main Artist) <br>
 Shuohao Huang [@NoRiceSushi] (Main Designer) <br>
 
-
+<p align="center">
+<img src="https://github.com/NoRiceSushi/Bomberman/blob/main/art/general_resources/pexels-fauxels-3184419.jpg" width="600" height="400">
