@@ -1,5 +1,8 @@
 
-**NARRATIVE**
+### Narrative
+
+***
+
 
 _Battle for Peace, Bomberman!!_
 
@@ -7,8 +10,14 @@ _It is the near future. In the corner of the galaxy lies the star Nogisusu, natu
 
 **(Introduction from PC Engine version manual)**
 
+<br>
+<br>
+<br>
 
-**ANALYSIS OF LEVELS**
+### Analysis of levels
+
+***
+
 
 The player must defeat their opponent to advance to the next level. The player can choose the difficulty of the game between Easy Mode, Normal Mode and Hard Mode. If the player chooses the Easy Mode the bombs will have a larger explosion radius, but if they choose Hard Mode, the fire will start with the smallest blast and the Megabomb bar will be harder to be filled.
 
@@ -22,8 +31,13 @@ There are a total of 9 opponents and each one has a unique strategy:
 * Buroru the ghost - This opponent starts to have an average speed at the field, he likes to stack blocks in the corners.
 
 
+<br>
+<br>
+<br>
 
-**GAMEPLAY**
+### Gameplay
+
+***
 
 Bomberman Panic Bomber is a "falling blocks" puzzle game based on the Bomberman franchise. As a player you must make the opponent to lose by causing their field to fill to the top with objects.
 
@@ -32,8 +46,14 @@ These bombs can be earned by causing chains of three identical blocks to disappe
 
 ![image](https://user-images.githubusercontent.com/125253383/222934270-ea0ad8f0-6c27-4099-9e99-b376bb56bc47.png)
 
+<br>
+<br>
+<br>
 
-**CONTROLS**
+### Controls
+
+***
+
 
 Left Arrow - Moves the block to the left
 
