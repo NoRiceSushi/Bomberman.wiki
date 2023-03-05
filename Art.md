@@ -2,6 +2,8 @@
 
 In this game we can find a very animated art and that provides to be the game much more dynamic and fun for the people who plays it. It uses a color palette that resembles the primary colors, using red, yellow, blue and finally green.<br>
 
+We were unable to find the concept art used in the development of the game.
+
 ***
 ### Sprites <br>
 **Obtainig the sprites**<br>
