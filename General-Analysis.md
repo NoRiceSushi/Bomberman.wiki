@@ -5,6 +5,11 @@ Bomberman Panic Bomber is a puzzle game. It is part of the Bomberman series, whi
 In this videogame, the player controls a character who drops bombs onto a playfield. The goal is to create chains of bombs that will explode and clear the playfield of all the blocks. The game features a single-player mode where the player must clear stages of increasing difficulty, and a multiplayer mode where two players can compete against each other.
 
 The gameplay mechanics of Bomberman Panic Bomber are similar to other popular puzzle games of the time, such as Tetris and Dr. Mario, but with its own unique twist. The game features cute and colorful graphics and a catchy soundtrack, which helped it gain popularity among puzzle game fans.
+
+<br>
+<p align="center">
+<img src="https://github.com/NoRiceSushi/Bomberman/blob/main/art/general_resources/PCE_Super_CD-ROM%C2%B2_Bomberman_-_Panic_Bomber_(Bonb%C4%81man_-_Panikku_Bonb%C4%81).png">
+
 ### Technical profile <br>
 ***
 Bomberman game was firstly developed for PC engine, so we can deduce that the specifications of the game must follow the PC Engine ones. The PC engine uses an effective 21 bit memory map... 13 bits of the address specified, and 8 bits from the MPR register. The topmost 3 bits are mapped through a Memory Management unit which maps to Ram/Rom or hardware. The CPU is a chip made by Hudson Soft, which has these specifications: <br><br>
