@@ -5,6 +5,12 @@ In this game we can find a very animated art and that provides to be the game mu
 ***
 ### Sprites <br>
 **Obtainig the sprites**<br>
+Special thanks to @msabate00 for showing us a methodology for obtaining sprites by recording the Mame emulator using mng files, after that cut it in Photoshop.
+
+**Sprites sheets**<br>
+
+![idle](https://im4.ezgif.com/tmp/ezgif-4-5e36f7215b.gif)
+
 
 
 Here we can see the main sprites of the game:
