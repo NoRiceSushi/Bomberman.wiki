@@ -1,7 +1,7 @@
 ### 
 Bomberman: Panic Bomber is game launched for different different electronic devices, with each device having different audios. The audio will be specifically from the Bomberman: Panic Bomber Neo-Geo (1994). 
 ***
-**Music**<br>
+### Music<br>
 The music is composed by Jun Chikuma and Kenichi Koyano.<br>
 Click [here](https://github.com/NoRiceSushi/Bomberman/tree/main/audio/audio_neo_geo) to check the entire music folder.<br>
 [Intro Neo-Geo](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/01%20Neo-Geo%20Opening%20Theme.ogg)<br>
@@ -31,7 +31,7 @@ Click [here](https://github.com/NoRiceSushi/Bomberman/tree/main/audio/audio_neo_
 [High Score](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/25%20High%20Score.ogg)<br>
 [Ending](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/26%20Ending.ogg)<br>
 ***
-**FX**
+### FX
 ***
 ### Reference
 https://downloads.khinsider.com/game-soundtracks/album/bomberman-panic-bomber-arcade<br>
