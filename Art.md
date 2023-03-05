@@ -9,9 +9,6 @@ Special thanks to @msabate00 for showing us a methodology for obtaining sprites 
 
 **Sprites sheets**<br>
 
-![idle](https://im4.ezgif.com/tmp/ezgif-4-5e36f7215b.gif)
-
-
 
 Here we can see the main sprites of the game:
 ![PanicBomberSprites](https://user-images.githubusercontent.com/125640224/222897488-5d214985-0cba-454d-9979-60b5af714e87.png)
