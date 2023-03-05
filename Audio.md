@@ -3,7 +3,8 @@ Bomberman: Panic Bomber is game launched for different different electronic devi
 ***
 ### Music<br>
 The music is composed by Jun Chikuma and Kenichi Koyano.<br>
-Click [here](https://github.com/NoRiceSushi/Bomberman/tree/main/audio/audio_neo_geo) to check the entire music folder.<br>
+<br>
+Click [here](https://github.com/NoRiceSushi/Bomberman/tree/main/audio/audio_neo_geo) to check the entire music folder in ogg format.<br>
 [Intro Neo-Geo](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/01%20Neo-Geo%20Opening%20Theme.ogg)<br>
 [Title](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/02%20Title.ogg)<br>
 [How to Play](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/03%20How%20to%20Play.ogg)<br>
@@ -31,7 +32,8 @@ Click [here](https://github.com/NoRiceSushi/Bomberman/tree/main/audio/audio_neo_
 [High Score](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/25%20High%20Score.ogg)<br>
 [Ending](https://github.com/NoRiceSushi/Bomberman/blob/main/audio/audio_neo_geo/26%20Ending.ogg)<br>
 ***
-### FX
+### SFX
+Click_ to check the entire sfx folder in wav format.<br>
 
 ***
 ### Reference
